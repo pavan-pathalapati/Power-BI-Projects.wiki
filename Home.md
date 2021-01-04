@@ -1,2 +1,2 @@
 
-![](https://picsart.com/u/pavankumarpatalapati)![](https://picsart.com/i/image-347440179073201)
+![](https://cdn140.picsart.com/347440179073201.png?type=webp&to=min&r=640)
